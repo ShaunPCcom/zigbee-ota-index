@@ -7,6 +7,12 @@
   },
   {
     "manufacturerCode": 4891,
+    "imageType": 2,
+    "fileVersion": 66818,
+    "url": "https://github.com/ShaunPCcom/zigbee-LED-ESP32-controller/releases/download/v1.5.2-beta/zb_led_controller_v1.5.2-beta.ota"
+  },
+  {
+    "manufacturerCode": 4891,
     "imageType": 3,
     "fileVersion": 132610,
     "url": "https://github.com/ShaunPCcom/esp32-ld2450-zigbee/releases/download/v2.6.2/ld2450_zb_c6_v2.6.2.ota"
